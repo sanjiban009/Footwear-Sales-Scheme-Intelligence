@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Footwear Sales Scheme Intelligence</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="data/schemes.js"></script><script defer src="dashboard.js"></script>
+</head>
+<body>
+<aside>
+  <a class="brand" href="#overview"><span class="logo">↗︎</span><span>Footwear<br><strong>Scheme Intelligence</strong></span></a>
+  <nav aria-label="Dashboard pages">
+    <a href="#overview" data-page="overview"><span>◈</span> FYTD overview</a>
+    <a href="#schemes" data-page="schemes"><span>▤</span> Scheme scorecard</a>
+    <a href="#states" data-page="states"><span>◇</span> State performance</a>
+  </nav>
+  <div class="aside-note"><i></i><div><strong>Synthetic dataset</strong><br>Indian footwear industry</div></div>
+</aside>
+<main>
+  <div class="top"><span>Commercial analytics <b>/</b> <span id="breadcrumb">FYTD overview</span></span><span class="tag">INDIA · INR</span></div>
+  <header><div><h1 id="title">Sales Scheme Evaluation</h1><p id="subtitle">Track sales lift, incremental contribution and which schemes to run again.</p></div><button id="export">↓ Export filtered CSV</button></header>
+  <section class="filters" aria-label="Filters">
+    <label>Financial year<select id="year"></select></label>
+    <label>FYTD through<select id="month"></select></label>
+    <label>State / UT<select id="state"></select></label>
+    <label>Channel<select id="channel"></select></label>
+    <label>Region<select id="region"></select></label>
+    <button id="reset">Reset</button>
+  </section>
+  <div id="content" aria-live="polite"></div>
+  <footer>Footwear Sales Scheme Intelligence · Portfolio demonstration</footer>
+</main>
+</body></html>
