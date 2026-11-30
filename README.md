@@ -2,7 +2,8 @@
 
 An offline, navy-blue portfolio dashboard for evaluating promotions in the Indian footwear industry. Follow profit and pair lift through the year, rank schemes by incremental contribution, and see an accountable next step for each offer.
 
-![FYTD overview](screenshots/01-fytd-overview.png)
+<img width="1440" height="1285" alt="01-fytd-overview" src="https://github.com/user-attachments/assets/ecafbf8c-e474-482d-a45f-22bbab0e9311" />
+
 
 ## Run the dashboard
 
@@ -27,8 +28,6 @@ Open `index.html` locally or publish the extracted files from the repository roo
 
 All promotion terms and results are fictional. State names identify demo markets and the market demand factors are synthetic assumptions.
 
-![Scheme scorecard](screenshots/02-scheme-scorecard.png)
-
-![State and UT performance](screenshots/03-state-performance.png)
-
-![West Bengal FYTD view](screenshots/04-west-bengal.png)
+<img width="1440" height="1285" alt="04-west-bengal" src="https://github.com/user-attachments/assets/a5215836-ef5e-4095-a09b-3faca466c242" />
+<img width="1440" height="1125" alt="03-state-performance" src="https://github.com/user-attachments/assets/529e88af-dacc-4b76-b4dd-9e808ccb8f03" />
+<img width="1440" height="1100" alt="02-scheme-scorecard" src="https://github.com/user-attachments/assets/b57ad1ac-0615-4a75-8d6d-6ca8d86bb9e5" />
